@@ -12,7 +12,7 @@ while True:
     try:
         bilangan = int(masuk)
         jmlh_input += 1
-
+        
         if bilangan % 2 == 0:
             jmlh_genap += 1
             jns = "genap"
@@ -20,7 +20,14 @@ while True:
             jmlh_ganjil += 1
             jns = "ganjil"
 
-        print(f"{bilangan} adalah bilangan {jns}")
+        if bilangan > 0:
+            jns_blngan = "positif"
+        elif bilangan < 0:
+            jns_blngan = "negatif"
+        else:
+            jns_blngan = "nol"
+
+        print(f"{bilangan} adalah bilangan {jns} dan bilangan {jns_blngan}")
 
     except ValueError:
         print("Input harus berupa angka atau 'x' untuk keluar bos!")
